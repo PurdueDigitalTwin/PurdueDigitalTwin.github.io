@@ -48,6 +48,8 @@
     "Zheng Qing": true,
     "Jaein Reuw": true,
     "Amrith Pusala": true,
+    "Kamila Kuatova": true,
+    "Minjae Kang": true,
   };
 
   document.querySelectorAll(".people-page .col-6 > h3").forEach(function (heading) {
